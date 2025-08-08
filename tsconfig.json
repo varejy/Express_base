@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+      "jsx": "react-jsx",
+      
+      "strict": true,
+      "allowJs": true,
+      "allowSyntheticDefaultImports": true,
+      "removeComments": true,
+      "preserveConstEnums": true,
+      "esModuleInterop": true,
+      "noImplicitAny": false,
+      
+      "importHelpers": true,
+      "sourceMap": true,
+      "declaration": true,
+      
+      "lib": ["DOM", "esnext"],
+      "module": "esnext",
+      "moduleResolution": "node",
+      "target": "ES5",
+      
+      "outDir": "./dist",
+      "rootDir": "./src",
+  },
+  "include": ["src"]
+}
